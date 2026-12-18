@@ -3,7 +3,7 @@
 Project: **AI Lab 2 Data Analysis** (Button & Bear Q4 offer decision)
 Owner: Thomas L. Ricks
 Prepared: December 18, 2026
-Status at handoff: site, workbook, and recording script built. GitHub, Vercel, and Notion links are recorded in the Links section at the end of this file and updated after deployment.
+Status at handoff: site, workbook, and recording script built, pushed to GitHub, and deployed live on Vercel production. Deployment protection is set to preview deployments only, so the production presentation link opens publicly while preview links stay protected.
 
 This file is the complete handoff. A developer who has only this repository and the original case files should be able to rebuild every number, change every assumption, redeploy the site, and know exactly what is proven, what is assumed, and what is still open.
 
@@ -284,7 +284,7 @@ Rebuild script: unzip `Button_Bear_Case_Files.zip` into a `source/` folder besid
 
 - GitHub repository: see Links.
 - Vercel: static deployment from repository root, no build command, no environment variables, no secrets.
-- Push to the production branch to redeploy. Verify after each deploy: home page, `/script/`, workbook download, scenario toggle, slider, phone width with no sideways scrolling.
+- Push to the production branch, then confirm a new deployment starts in Vercel. The project was created through the Composio Vercel connection; if a push does not auto-deploy, create a production deployment from the GitHub repo in Vercel or through Composio `VERCEL_CREATE_NEW_DEPLOYMENT` with the repository ID and `main` ref. Verify after each deploy: home page, `/script/`, workbook download, scenario toggle, slider, phone width with no sideways scrolling.
 - Local check: `python3 -m http.server 8766 --bind 127.0.0.1` from repository root, then open `http://127.0.0.1:8766/`.
 
 ## 15. Recording checklist for Thomas
@@ -305,12 +305,12 @@ Rebuild script: unzip `Button_Bear_Case_Files.zip` into a `source/` folder besid
 
 ## 17. Links
 
-- GitHub repository: TO BE FILLED AFTER CREATION
-- Live site (Vercel): TO BE FILLED AFTER DEPLOYMENT
-- Recording script page: TO BE FILLED AFTER DEPLOYMENT
+- GitHub repository: https://github.com/tommyknocker66-dotcom/ai-lab-2-data-analysis (public; repository already existed empty under Thomas's account on December 18, 2026 and was used instead of creating a duplicate)
+- Live site (Vercel production): https://ai-lab-2-data-analysis-tommyknocker.vercel.app/
+- Recording script page: https://ai-lab-2-data-analysis-tommyknocker.vercel.app/script/
 - Notion page: https://app.notion.com/p/AI-Lab-2-Data-Analysis-Button-Bear-43a7dfea307481d9af45f44624c01764
 - Case site (frozen, reviewer access not established): https://button-bear-growth-case.parthintelligence.chatgpt.site/case/
 
 ## 18. Change log
 
-- December 18, 2026: Notion plan page created before building, via Composio. Analysis rebuilt from raw orders. Site, workbook, script, README, and this handoff built. GitHub and Vercel steps follow in the same work session and are recorded in Links when verified live.
+- December 18, 2026: Notion plan page created before building, via Composio. Analysis rebuilt from raw orders. Site, workbook, script, README, and this handoff built and pushed to GitHub (commit 87f7766). Vercel production deployment created from the GitHub repo via Composio; the direct Vercel connector could not create the project (403), so Composio was used as Thomas directed. Deployment protection set to preview only so the production link opens publicly. Notion updated after deployment.
