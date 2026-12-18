@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Lab 2 Data Analysis — Thomas L. Ricks · Button &amp; Bear</title>
+<meta name="description" content="Thomas L. Ricks, MasterClass Executive AI Lab 2: Data and Financial Analysis. Button & Bear Q4 offer decision, rebuilt from 10,800 orders.">
+<style>
+:root{--navy:#10243e;--navy2:#17365e;--gold:#c9a227;--gold2:#e6c65c;--cream:#f7f1e3;--paper:#fffdf7;--ink:#1c2733;--muted:#5a6a7a;--line:#ddd3ba;--green:#177245;--red:#b3261e;--amber:#9a6a00;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:var(--navy2)} .sans,nav,.kicker,.btn,.stat b,.card h3,th,.tag{font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:10;background:rgba(16,36,62,.97);color:#fff;border-bottom:3px solid var(--gold)}
+nav{max-width:1180px;margin:auto;display:flex;gap:18px;align-items:center;padding:12px 20px;flex-wrap:wrap;font-size:14px}
+nav .brand{font-weight:700;letter-spacing:.04em;margin-right:auto}nav a{color:#fff;text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 62%,#244a73);color:#fff;padding:64px 20px 52px}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--gold2);font-weight:700}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:14px 0}h2{font-size:clamp(28px,4vw,42px);line-height:1.12;color:var(--navy);margin:0 0 12px}h3{color:var(--navy)}
+.hero p{font-size:clamp(18px,2.4vw,23px);max-width:860px;color:#eef3f8}
+.rec{background:#fff;color:var(--ink);border-left:8px solid var(--gold);border-radius:var(--radius);padding:22px 24px;margin-top:28px;max-width:920px;box-shadow:0 16px 40px rgba(0,0,0,.22)}
+.rec strong{color:var(--navy);font-size:21px}
+.btn{display:inline-block;background:var(--gold);color:#171106!important;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:999px;margin:8px 8px 0 0}
+.btn.secondary{background:transparent;color:#fff!important;border:2px solid #fff}
+section{padding:54px 0;border-bottom:1px solid var(--line)}section.alt{background:var(--cream)}
+.lede{font-size:19px;max-width:900px;color:#33465c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:24px}
+.card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:var(--radius);padding:20px}
+.card.pick{border-top-color:var(--green);box-shadow:0 10px 28px rgba(16,36,62,.12)}
+.card h3{margin-top:0}.price{font-size:30px;color:var(--navy);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:26px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}.stat b{display:block;font-size:30px;color:var(--navy)}.stat span{color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:#fff;margin-top:20px;font-size:16px}
+th{background:var(--navy);color:#fff;text-align:left;padding:12px}td{padding:11px 12px;border-bottom:1px solid #e7dfca;vertical-align:top}
+tr.pick td{background:#eaf5ee;font-weight:700}.neg{color:var(--red);font-weight:700}.pos{color:var(--green);font-weight:700}
+.bar-row{display:grid;grid-template-columns:220px 1fr 110px;gap:12px;align-items:center;margin:10px 0;font-family:Arial,sans-serif;font-size:14px}
+.bar{height:22px;background:#e9e2cf;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:var(--navy2)}.bar i.gold{background:var(--gold)}.bar i.green{background:var(--green)}.bar i.red{background:var(--red)}
+.callout{background:#fff;border:1px solid var(--line);border-left:8px solid var(--navy2);border-radius:var(--radius);padding:20px 22px;margin-top:22px}
+.callout.warn{border-left-color:var(--amber)}.callout.good{border-left-color:var(--green)}
+.toggle{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.toggle button{font-family:Arial,sans-serif;font-weight:700;border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:10px 16px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--navy);color:#fff}
+input[type=range]{width:100%;accent-color:var(--navy2);height:36px}
+.big{font-size:28px;color:var(--navy);font-weight:700}
+ol li,ul li{margin:8px 0}.tag{display:inline-block;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;color:var(--navy)}
+footer{background:var(--navy);color:#dbe6f2;padding:38px 20px}footer a{color:var(--gold2)}
+@media(max-width:700px){.bar-row{grid-template-columns:1fr}.bar-row b{text-align:left}table{font-size:14px}th,td{padding:9px}nav{gap:10px}section{padding:40px 0}}
+@media print{header,.toggle,.btn{display:none}section{padding:24px 0}.hero{padding:28px 20px}}
+</style>
+</head>
+<body>
+<header><nav>
+<span class="brand">THOMAS L. RICKS · AI LAB 2</span>
+<a href="#decision">Decision</a><a href="#q3">Q3 truth</a><a href="#q4">Q4 model</a><a href="#bundle">Bundle test</a><a href="#readiness">Readiness</a><a href="#recommendation">Recommendation</a><a href="script/">Recording script</a>
+</nav></header>
+
+<div class="hero"><div class="wrap">
+<div class="kicker">MasterClass Executive · Data &amp; Financial Analysis · Button &amp; Bear</div>
+<h1>More orders.<br>Almost no profit.</h1>
+<p>I am Thomas Ricks. I lead go-lives, so I do not call something ready because the screen looks good. I call it ready when the numbers, the stock, the cash, and the fallback are ready. I used that same test on Button &amp; Bear.</p>
+<div class="rec"><strong>My recommendation: pilot Option B, the price and shipping reset. Test the bundle against B at the same time. Do not continue the blanket promotion, and do not roll the bundle out broadly yet.</strong>
+<p>The bundle wins on paper by $2,351 in the planning case. That lead disappears if more than about 27% of bundle buyers would have bought the Pocket + Classic pair at full price anyway. Nobody has measured that yet. That is the decision.</p></div>
+<a class="btn" href="script/">Open my recording script</a>
+<a class="btn secondary" href="analysis/Button_Bear_Analysis_Model.xlsx">Download the working model (.xlsx)</a>
+<div class="stats">
+<div class="stat"><b>10,800</b><span>orders rebuilt and reconciled, April to September</span></div>
+<div class="stat"><b>$5,537</b><span>Q3 operating profit, against a $31,400 budget</span></div>
+<div class="stat"><b>$47,881</b><span>Option B planning profit for Q4</span></div>
+<div class="stat"><b>27%</b><span>bundle cannibalization break point</span></div>
+</div>
+</div></div>
+
+<section id="decision"><div class="wrap">
+<div class="kicker">1 · The decision · September 30, 2026</div>
+<h2>Choose the Q4 offer before buying more stock</h2>
+<p class="lede">Button &amp; Bear sells keepsake teddy bears online: Pocket $20, Classic $35, Bedtime $50. Leadership must choose one offer for October to December, then commit to inventory with a 45-day lead time.</p>
+<div class="grid">
+<div class="card"><h3>A · Continue</h3><div class="price">10% off + free delivery</div><p>Keep the current promotion on every order.</p><p><span class="tag">Planning profit $8,660</span></p></div>
+<div class="card pick"><h3>B · Reset ✓ Pilot this</h3><div class="price">List price</div><p>$4.95 delivery below a $45 merchandise subtotal. Free delivery at $45 or more.</p><p><span class="tag">Planning profit $47,881</span></p></div>
+<div class="card"><h3>C · Reset + bundle</h3><div class="price">$49 bundle</div><p>Option B, plus Pocket + Classic with a gift sleeve for $49. The sleeve adds $0.50 cost. No added discount.</p><p><span class="tag">Planning profit $50,232, fragile</span></p></div>
+</div>
+<div class="callout"><strong>How I worked:</strong> Explore, Frame, Analyze, Verify, Visualize. I rebuilt the money from <em>orders.csv</em> and <em>order_items.csv</em> at order level, so shipping was never counted twice after joining product lines. All 10,800 orders match the monthly records. Source files stayed unchanged.</div>
+</div></section>
+
+<section id="q3" class="alt"><div class="wrap">
+<div class="kicker">2 · What Q3 revealed</div>
+<h2>Orders beat budget by 20%. Profit fell by 82%.</h2>
+<p class="lede">That is the first finding, and it changes the question. The problem is not demand. The problem is what each order kept after discount, delivery, and marketing.</p>
+<table>
+<tr><th>Q3 2026</th><th>Budget</th><th>Actual</th><th>Change</th></tr>
+<tr><td>Orders</td><td>5,000</td><td>6,000</td><td class="pos">+20.0%</td></tr>
+<tr><td>Revenue</td><td>$175,000</td><td>$185,999</td><td>+6.3%</td></tr>
+<tr><td>Product cost</td><td>$70,600</td><td>$84,462</td><td>+$13,862</td></tr>
+<tr><td>Shipping / fulfilment</td><td>$25,000</td><td>$39,000</td><td>+$14,000</td></tr>
+<tr><td>Marketing</td><td>$30,000</td><td>$39,000</td><td>+$9,000</td></tr>
+<tr><td><strong>Operating profit</strong></td><td><strong>$31,400</strong></td><td><strong>$5,537</strong></td><td class="neg">−82.4%</td></tr>
+</table>
+<h3>Where the $25,864 of profit went</h3>
+<div class="bar-row"><span>Extra 1,000 orders helped</span><div class="bar"><i class="green" style="width:38%"></i></div><b>+$9,880</b></div>
+<div class="bar-row"><span>10% discount</span><div class="bar"><i class="red" style="width:100%"></i></div><b>−$20,667</b></div>
+<div class="bar-row"><span>Shipping cost $5.00 → $6.50 / order</span><div class="bar"><i class="red" style="width:44%"></i></div><b>−$9,000</b></div>
+<div class="bar-row"><span>Smaller, different baskets</span><div class="bar"><i class="gold" style="width:16%"></i></div><b>−$3,335</b></div>
+<div class="bar-row"><span>Marketing $6.00 → $6.50 / order</span><div class="bar"><i class="gold" style="width:15%"></i></div><b>−$3,000</b></div>
+<p>Product-cost mix saved $258. The bridge adds back to $5,537 exactly. It explains the money. It does <strong>not</strong> prove the promotion caused every change, because marketing rose and the carrier surcharge rose from $0.50 in July to $1.50 in September at the same time.</p>
+<div class="grid">
+<div class="card"><h3>Baskets got small</h3><p>One Pocket alone was 21.9% of orders April to June, then <strong>43.7% in Q3</strong>. The Pocket + Classic pair fell from 16.9% to 8.3%. Units per order fell from 1.35 to 1.20.</p></div>
+<div class="card"><h3>Paid volume, flat organic</h3><p>Paid-attributed orders rose every Q3 month. Organic / direct stayed at 700 a month. Marketing cost $10 per paid-attributed order in Q3. Attribution is descriptive, not proof of lift, but there is no organic lift in these records to point to.</p></div>
+<div class="card"><h3>Small orders carry the pain</h3><p>A single Pocket under Option A keeps about $3.50 before marketing and overhead, using Q3 delivery cost. Pay $10 to acquire that order and the order is underwater before overhead.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="kicker">3 · Market context</div>
+<h2>Delivered price is the honest comparison</h2>
+<p class="lede">Competitor snapshots are synthetic and frozen at September 30. They give context. They do not prove what Button &amp; Bear customers will do.</p>
+<table>
+<tr><th>Offer</th><th>Contents</th><th>Delivered price</th></tr>
+<tr><td>Button &amp; Bear Pocket, Option B</td><td>1 bear · 15 cm · $20 + $4.95</td><td>$24.95</td></tr>
+<tr><td>Little Paws Tiny Pal</td><td>1 bear · 14 cm</td><td>$21.95</td></tr>
+<tr><td>Button &amp; Bear Classic, Option B</td><td>1 bear · 28 cm · $35 + $4.95</td><td>$39.95</td></tr>
+<tr><td>Little Paws Comfort</td><td>1 bear · 24 cm</td><td>$34.95</td></tr>
+<tr><td>Willow &amp; Wool Heirloom</td><td>1 bear · 30 cm · cotton outer</td><td>$43.95</td></tr>
+<tr><td>Nightlight Goodnight Duo</td><td>2 bears · 26 + 14 cm · sleeve</td><td>$48.00</td></tr>
+<tr class="pick"><td>Button &amp; Bear bundle, Option C</td><td>Pocket 15 cm + Classic 28 cm · sleeve</td><td>$49.00</td></tr>
+</table>
+<p>The bundle is $1 above Nightlight's duo, with larger bears. That is a fair shelf comparison. It is not evidence that 15% of orders will choose it.</p>
+</div></section>
+
+<section id="q4" class="alt"><div class="wrap">
+<div class="kicker">4 · Q4 model · assumptions visible</div>
+<h2>B and C both beat A by a wide margin. C beats B by a thin one.</h2>
+<p class="lede">Planning case: 7,200 orders if A continues; B and C lose 10% of orders when the discount ends; 15% of C orders take the bundle; delivery cost $6.97 per order; marketing $45,000 and overhead $18,000 for every offer. Every one of those demand numbers is an unvalidated estimate.</p>
+<div class="toggle" role="group" aria-label="Scenario">
+<button type="button" data-scenario="planning" aria-pressed="true">Planning</button>
+<button type="button" data-scenario="downside" aria-pressed="false">Downside</button>
+<button type="button" data-scenario="upside" aria-pressed="false">Upside</button>
+</div>
+<p id="scenario-note" class="lede"></p>
+<div id="scenario-chart"></div>
+<table>
+<thead><tr><th>Offer</th><th>Orders</th><th>Contribution / order</th><th>Operating profit</th></tr></thead>
+<tbody id="scenario-table"></tbody>
+</table>
+<div class="callout good"><strong>How wrong can the reset be and still win?</strong> Option B could lose about 42% of Option A's orders and still match A's planning profit. The model assumes a 10% loss. That cushion is why B is the pilot. It is not proof that customers will stay. The pilot measures it.</div>
+</div></section>
+
+<section id="bundle"><div class="wrap">
+<div class="kicker">5 · Adversarial check</div>
+<h2>What would bundle buyers have bought without the bundle?</h2>
+<p class="lede">This is the question that changed my answer. The planning model assumes bundles replace a proportional slice of all Q3 baskets. Real bundle buyers are not a proportional slice. They are gift buyers, and some already planned to buy both bears.</p>
+<table>
+<tr><th>Bundle replaces…</th><th>Contribution change per bundle</th></tr>
+<tr><td>One Pocket</td><td class="pos">+$9.55</td></tr>
+<tr><td>One Classic</td><td class="pos">+$0.55</td></tr>
+<tr><td>A full-price Pocket + Classic pair ($55)</td><td class="neg">−$6.50</td></tr>
+<tr><td>Proportional Q3 basket (planning assumption)</td><td class="pos">+$2.42</td></tr>
+</table>
+<div class="callout warn">
+<label for="cannibal"><strong>Try it:</strong> what share of bundle buyers would have bought the full-price pair anyway? <span id="cannibal-value" class="big">0%</span></label>
+<input id="cannibal" type="range" min="0" max="100" value="0" step="1">
+<p id="cannibal-result" class="big"></p>
+<p>At 0%, C keeps its $2,351 planning lead. At about 27%, the lead is gone. At 100%, C profit falls to about $41,563, well below B at $47,881. The rest of the bundle buyers in this test are assumed to replace a proportional basket.</p>
+</div>
+</div></section>
+
+<section id="readiness" class="alt"><div class="wrap">
+<div class="kicker">6 · Readiness gate · stock and cash</div>
+<h2>A good offer that stocks out in December is not ready</h2>
+<div class="grid">
+<div class="card pick"><h3>B · Reset</h3><p>Buy Pocket 1,800 · Classic 800 · Bedtime 500</p><div class="price">$36,600</div><p>50% deposit $18,300. Cash after deposit $46,700. Ending planning stock is thin: 61 / 31 / 180.</p></div>
+<div class="card"><h3>C · Bundle</h3><p>Buy Pocket 2,100 · Classic 1,400 · Bedtime 500</p><div class="price">$47,400</div><p>50% deposit $23,700. Cash after deposit $41,300. That is $10,800 more stock money than B for a $2,351 planning lead.</p></div>
+<div class="card"><h3>Upside warning</h3><p>Upside C needs a $101,000 purchase. The $50,500 deposit alone leaves $14,500 of the $65,000 opening cash, below the $15,000 reserve, before October marketing and overhead.</p><p><strong>Profit is not cash.</strong></p></div>
+</div>
+<ul>
+<li><strong>Lead time:</strong> order October 1, stock arrives about November 15. Planning stock lasts to November 15 in every offer. Pocket is tightest. Delay the order two weeks and Pocket is the first stockout risk.</li>
+<li><strong>December concentration:</strong> December is 2,600 of 7,200 planning A orders. A December stockout costs the most and cannot be fixed inside a 45-day lead time.</li>
+<li><strong>Cash timing is unconfirmed:</strong> when customer money clears and when the dispatch balance is due will decide the real low point. Confirm both before launch.</li>
+<li><strong>Returns are zero in this case.</strong> A real gift quarter will not be zero, and January returns sit outside the Q4 window. Do not spend the whole margin in December.</li>
+</ul>
+</div></section>
+
+<section><div class="wrap">
+<div class="kicker">7 · Converge and diverge</div>
+<h2>Where the sources agree, and where they do not</h2>
+<table>
+<tr><th>Item</th><th>My rebuild from raw files</th><th>Lesson slides</th><th>Example transcript</th></tr>
+<tr><td>Planning profit A / B / C</td><td>$8,660 / $47,881 / $50,232</td><td>$8,660 / $47,881 / $50,232</td><td>About $9,000 / $49,000 / $51,000</td></tr>
+<tr><td>Planning stock purchase B / C</td><td>$36,600 / $47,400</td><td>$36,600 / $47,400</td><td>$36,400 / $48,000</td></tr>
+<tr><td>Recommendation</td><td>Pilot B, test C against B, readiness gate first</td><td>Sensitivity points the same way</td><td>Pilot B, then test bundle</td></tr>
+</table>
+<p><strong>Converge:</strong> the arithmetic, the order of the offers, and the direction of the recommendation. <strong>Diverge:</strong> the example transcript rounds profit and stock money, so I use the exact rebuild on screen. <strong>What none of the sources proves:</strong> price elasticity, where bundle buyers come from, or conversion per visitor, because visitor data was not supplied.</p>
+<div class="callout warn"><strong>What I am not seeing, stated plainly:</strong> no visitor or conversion data, no repeat-customer data, no returns, no confirmed Q4 carrier contract, no collection or dispatch payment timing, and no test of the $45 free-shipping cliff. Two Pockets at $40 pay $4.95 and land at $44.95 delivered. Customers will see that cliff even if the model does not.</div>
+</div></section>
+
+<section id="recommendation" class="alt"><div class="wrap">
+<div class="kicker">8 · Recommendation and next test</div>
+<h2>Pilot B. Test C against B. Earn the bundle rollout.</h2>
+<ol>
+<li><strong>Launch B as the pilot offer</strong> and order stock for B planning demand now, because the 45-day clock is already the constraint. Set a reorder trigger by days of Pocket cover, not by calendar hope.</li>
+<li><strong>Run B and C at the same time</strong> to comparable visitors. Do not run them one after the other in Q4, because December demand will swamp the comparison.</li>
+<li><strong>Judge on contribution per visitor</strong>, not orders alone: revenue minus product cost minus delivery cost, divided by visitors in each group. That answers whether better margin offsets fewer purchases.</li>
+<li><strong>Track the bundle source:</strong> pair-basket rate in B versus bundle rate in C, average basket, shipping revenue, conversion, stock cover by SKU, and cash low point against the $15,000 reserve.</li>
+<li><strong>Stop rules written before launch:</strong> roll C out only if contribution per visitor beats B, cannibalization stays safely under the 27% break point, Pocket and Classic cover stays above the reorder trigger, and projected cash stays above reserve. If any gate fails, B stays and the bundle goes back for repricing.</li>
+</ol>
+<div class="callout good"><strong>How AI helped, and where my judgment sits.</strong> AI rebuilt 10,800 orders, traced the Q3 bridge, modeled three scenarios, and tried to break the bundle case. My judgment was to stop at the paper winner, ask what bundle buyers would have done anyway, and put stock, cash, and a fallback gate in front of rollout. That is the same discipline I use on a go-live: prove readiness, pilot, measure, then scale.</div>
+<a class="btn" href="script/">Read the recording script</a>
+<a class="btn" href="analysis/Button_Bear_Analysis_Model.xlsx">Inspect the workbook</a>
+</div></section>
+
+<footer><div class="wrap">
+<p><strong>Thomas L. Ricks</strong> · MasterClass Executive AI Lab 2 · Data &amp; Financial Analysis</p>
+<p>Button &amp; Bear is a fictional, synthetic teaching case as of September 30, 2026. USD, US direct-to-consumer only, sales tax excluded. Actuals April to September 2026. Forecast October to December 2026. Planning assumptions are unvalidated estimates, and competitor snapshots do not prove demand.</p>
+<p>Sources: Company_Financials.xlsx, Planning_Inputs.xlsx, orders.csv, order_items.csv, monthly_actuals.csv, budget.csv, planning_assumptions.csv, inventory.csv, supplier_terms.csv, competitor_snapshots.csv, marketing_attribution.csv, learner brief, and November 5, 2026 lesson slides.</p>
+</div></footer>
+
+<script>
+const scenarios={
+ planning:{note:"Planning: A 7,200 orders. B and C lose 10% of orders. Bundle share 15%. Delivery $6.97 per order.",rows:[["A · Continue",7200,9.95,8660],["B · Reset",6480,17.11,47881],["C · Reset + bundle",6480,17.47,50232]]},
+ downside:{note:"Downside: A orders fall 20%. B and C lose 25% against that. Bundle share 0%, so B and C match. Delivery $7.55 per order.",rows:[["A · Continue",5760,9.37,-9013],["B · Reset",4320,16.53,8415],["C · Reset + bundle",4320,16.53,8415]]},
+ upside:{note:"Upside: A orders rise 20%. B and C gain 5% against that. Bundle share 35%. Delivery $6.40 per order. Stock and cash, not profit, become the limit.",rows:[["A · Continue",8640,10.52,27917],["B · Reset",9072,17.68,97405],["C · Reset + bundle",9072,18.53,105085]]}
+};
+const money=n=>(n<0?"−$":"$")+Math.abs(Math.round(n)).toLocaleString("en-US");
+function showScenario(name){
+ const s=scenarios[name];document.getElementById("scenario-note").textContent=s.note;
+ const max=Math.max(...s.rows.map(r=>Math.abs(r[3])));
+ document.getElementById("scenario-chart").innerHTML=s.rows.map(r=>`<div class="bar-row"><span>${r[0]}</span><div class="bar"><i class="${r[3]<0?"red":r[0].startsWith("B")?"green":"gold"}" style="width:${Math.max(3,Math.abs(r[3])/max*100)}%"></i></div><b>${money(r[3])}</b></div>`).join("");
+ document.getElementById("scenario-table").innerHTML=s.rows.map(r=>`<tr class="${r[0].startsWith("B")?"pick":""}"><td>${r[0]}</td><td>${r[1].toLocaleString()}</td><td>$${r[2].toFixed(2)}</td><td>${money(r[3])}</td></tr>`).join("");
+ document.querySelectorAll("[data-scenario]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.scenario===name?"true":"false"));
+}
+document.querySelectorAll("[data-scenario]").forEach(b=>b.addEventListener("click",()=>showScenario(b.dataset.scenario)));
+showScenario("planning");
+const slider=document.getElementById("cannibal");
+function showCannibal(){
+ const x=Number(slider.value)/100;
+ const cProfit=47881+972*((1-x)*2.4187+x*(-6.50));
+ document.getElementById("cannibal-value").textContent=slider.value+"%";
+ document.getElementById("cannibal-result").textContent=`Option C planning profit: ${money(cProfit)} · Option B: $47,881 · ${cProfit>=47881?"C still leads":"B now leads"}`;
+}
+slider.addEventListener("input",showCannibal);showCannibal();
+</script>
+</body>
+</html>
