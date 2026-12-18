@@ -1,97 +1,95 @@
 # AI Lab 2 Recording Script: Thomas L. Ricks
 
-Read the bold lines out loud. Do not read the screen cues in brackets.
-Target: about 4 minutes at a calm pace. The lab asks for 3 to 5 minutes, in your own voice, with the finished dashboard visible on screen.
+**My decision: Option B. My initial judgment was supported by the analysis.**
 
-> Step 1 verification (not read aloud): Historical order, revenue, cost and profit figures were independently reconciled from learner case files. The Q3 historical comparison is confirmed. Q4 scenario figures, stock purchases, bundle threshold, and the recommendation are retained from the earlier project but are NOT reconfirmed by Step 1. Do not record those sections as verified until you complete Frame, Analyze and Verify.
->
-> [AI_LAB_2_EXPLORE_NOTES.md](AI_LAB_2_EXPLORE_NOTES.md)
+Target: 4 to 5 minutes in my own voice. Read the spoken paragraphs. Screen cues are not spoken. The Q4 figures are modeled results using management assumptions, not proven future results.
 
 ## Before you press record
 
-1. Open the presentation site and leave it at the top, on “More orders. Almost no profit.”
-2. Open this script on a second screen or printed beside you.
-3. Record a 10-second test and play it back. Check that your voice is clear and the site text is readable.
-4. Scroll slowly as you talk. Pause half a second at each new section. Plain and steady beats fast.
+1. Open the presentation site and the teleprompter at `/script/` on a second screen or beside the presentation.
+2. Record a ten-second test and play it back. Check audio and screen readability.
+3. Set a comfortable text size and auto-scroll speed, then press Start. Pause at each screen transition as needed. The audience should see the presentation, not the reading controls.
+
+## 0:00–0:40 · The decision
+
+[Screen: Presentation: opening recommendation and the three offer cards.]
+
+**I'm Thomas Ricks. In healthcare implementation, I don't call something ready just because it looks good on paper. The numbers, resources and risks all have to check out.**
+
+**Button and Bear had to choose its fourth-quarter offer before buying more inventory. My initial assumption was that Option B, regular prices and four dollars and ninety-five cents delivery below forty-five dollars, would be the stronger business decision.**
+
+**I wanted the data to test my assumption, not simply confirm it.**
 
 ---
 
-## 0:00–0:35 · The decision
+## 0:40–1:15 · Checking the data
 
-[Screen: top of the site, then scroll to the three offer cards.]
+[Screen: Presentation: How I worked and the Q3 actuals table.]
 
-**I'm Thomas Ricks. I lead go-lives, so I do not call something ready because the screen looks good. I call it ready when the numbers, the stock, the cash, and the fallback are ready.**
+**I started with the raw records: ten thousand eight hundred completed orders and twelve thousand six hundred thirty product lines.**
 
-**For this lab, I used that test on Button and Bear, a fictional teddy-bear company choosing its next quarter's offer before buying more stock. Option A keeps ten percent off and free delivery. Option B resets prices, charges four dollars and ninety-five cents for delivery below forty-five dollars, and ships free at forty-five dollars or more. Option C adds a forty-nine dollar Pocket and Classic bundle with a gift sleeve.**
+**I grouped product lines by order to avoid double counting delivery costs. All six months reconciled. I checked duplicates, refunds and missing order links, and found no exceptions.**
 
-**At first look, the bundle wins. My job was to find out if that win was real.**
-
-## 0:35–1:05 · Checking the data
-
-[Screen: the “How I worked” box, then the Q3 table.]
-
-**I used AI to rebuild the business from the raw records: ten thousand eight hundred orders and twelve thousand six hundred thirty product lines.**
-
-**We grouped product lines by order first so shipping was never counted twice. The order-derived totals matched all six reported months. Marketing was checked against the attribution file, and overhead came from the monthly financial records.**
-
-## 1:05–1:50 · What Q3 revealed
-
-[Screen: Q3 table and the profit bridge bars.]
-
-**Here is the first finding. More orders did not mean more profit.**
-
-**In Q3, orders beat budget by twenty percent. Revenue beat budget by only about six percent. Operating profit was five thousand five hundred thirty-seven dollars, against a thirty-one thousand four hundred dollar budget.**
-
-**The extra orders helped by about nine thousand nine hundred dollars. The ten percent discount took back about twenty thousand seven hundred. Higher shipping cost per order took another nine thousand. Smaller baskets and higher marketing cost finished the bridge.**
-
-**Single-bear baskets rose from about sixty-five percent in April through June to eighty percent in Q3. Paid-attributed orders rose, while organic and direct orders stayed flat during Q3. That bridge explains the money. It does not prove the promotion caused every change, because marketing and carrier surcharges rose at the same time.**
-
-## 1:50–2:45 · The Q4 model and the bundle question
-
-[Screen: scenario buttons. Click Planning, then Downside, then back to Planning. Then scroll to the bundle slider.]
-
-**Next, I modeled all three offers under planning, downside, and upside assumptions, and kept those estimates visible.**
-
-**In the planning case, Option A makes about eight thousand seven hundred dollars. Option B, the reset, makes about forty-seven thousand nine hundred. Option C, the bundle, makes about fifty thousand two hundred.**
-
-**So on paper, the bundle wins by about twenty-three hundred dollars. Then I asked the question that matters: what would bundle buyers have bought without the bundle?**
-
-[Screen: move the slider slowly from 0% to about 30%, then to 50%.]
-
-**If a bundle replaces one Pocket bear, it adds nine fifty-five. If it replaces one Classic, it adds fifty-five cents. But if it replaces a Pocket and Classic pair the customer would have bought at full price, it loses six fifty.**
-
-**Watch the slider. If more than about twenty-seven percent of bundle buyers would have bought the pair anyway, the bundle lead over Option B is gone. Nobody has measured that yet.**
-
-## 2:45–3:25 · Stock and cash readiness
-
-[Screen: readiness gate cards.]
-
-**Then I checked readiness, the way I would on a go-live. Can we stock it, and can we fund it?**
-
-**Option B needs about thirty-six thousand six hundred dollars of stock. The bundle needs forty-seven thousand four hundred. That is ten thousand eight hundred dollars more stock money for a twenty-three hundred dollar paper lead.**
-
-**Stock takes forty-five days to arrive, and Pocket bears run tightest. In the upside bundle case, the supplier deposit alone pushes cash below the fifteen thousand dollar reserve.**
-
-**Profit is not cash. I will not call that ready.**
-
-## 3:25–4:30 · Recommendation and close
-
-[Screen: recommendation list, then scroll back to the top recommendation box.]
-
-**My recommendation is to pilot Option B, the price and shipping reset, and test the bundle against B at the same time, to comparable visitors.**
-
-**Judge it on contribution per visitor, not orders alone. Track bundle source, basket size, stock cover, and cash. The bundle earns rollout only if it beats B per visitor, cannibalization stays safely under twenty-seven percent, and stock and cash hold.**
-
-**AI helped me rebuild the evidence and try to break my own answer. My judgment was to stop at the paper winner and put a readiness gate in front of it.**
-
-**That is how I work: prove readiness, pilot, measure, then scale. Thank you.**
+**That gave me a reliable historical foundation, not proof of future customer behavior.**
 
 ---
 
-## If you run long
+## 1:15–2:00 · What Q3 revealed
 
-Cut this sentence first: “Single-bear baskets rose from about sixty-five percent in April through June to eighty percent in Q3. Paid-attributed orders rose, while organic and direct orders stayed flat during Q3.”
+[Screen: Presentation: Q3 actual versus budget and profit bridge.]
 
-## If you run short
+**The biggest lesson was that more orders did not mean more profit. In Q3, orders beat budget by twenty percent. Revenue was only about six percent above budget, and operating profit was five thousand five hundred thirty-seven dollars against a budget of thirty-one thousand four hundred.**
 
-Add this sentence after the Q3 bridge: “April to June made about fifty-five thousand dollars on fewer orders, which is another warning that Q3 volume was bought at a price, even though seasonality means I cannot prove the whole difference was the promotion.”
+**The discount reduced merchandise revenue by about twenty thousand seven hundred dollars. Higher delivery cost per order took another nine thousand from the volume-adjusted budget.**
+
+**Single-bear orders rose from about sixty-five percent in April through June to eighty percent in Q3. Free delivery may have reduced the incentive to build larger baskets, but marketing and carrier charges changed too.**
+
+---
+
+## 2:00–2:55 · Comparing the three offers
+
+[Screen: Presentation: scenario model, then bundle sensitivity slider.]
+
+**I compared all three offers using planning, downside and upside assumptions. In the planning case, Option A produced about eight thousand seven hundred dollars in operating profit. Option B produced forty-seven thousand nine hundred, and Option C about fifty thousand two hundred.**
+
+**I was prepared to accept fewer orders in exchange for better profitability. Despite assuming a ten percent order decline against A, B still earned substantially more. That supported my original assumption.**
+
+**C looked better on paper. But if more than about twenty-seven percent of bundle buyers would already have bought the Pocket and Classic pair, C loses its modeled advantage over B. Nobody has measured that behavior yet.**
+
+---
+
+## 2:55–3:40 · Inventory and cash readiness
+
+[Screen: Presentation: readiness cards, supplier lead time and cash reserve.]
+
+**Then I applied my go-live readiness test. Can we stock it, and can we fund it?**
+
+**In the planning case, B needs thirty-six thousand six hundred dollars in stock purchases. C needs forty-seven thousand four hundred. That's ten thousand eight hundred dollars more stock for a modeled profit advantage of only about twenty-three hundred dollars.**
+
+**Inventory takes forty-five days to arrive. Half is paid at order placement and half at dispatch. In the upside bundle scenario, the deposit leaves fourteen thousand five hundred dollars, below the fifteen thousand dollar reserve.**
+
+**Profit is not cash. I'd verify payment timing and stock availability before purchasing.**
+
+**This is the information I would take to the CFO of my organization: reconciled actuals against budget, the profit scenarios and assumptions, the stock commitment, supplier payment terms, and the projected cash exposure. I would ask for conditional approval of B, not approval based on profit alone.**
+
+---
+
+## 3:40–4:35 · My choice: Option B
+
+[Screen: Presentation: recommendation, pilot controls, then return to the opening recommendation.]
+
+**My decision is Option B. My original assumption was that restoring regular prices and a delivery threshold was the stronger business choice. After checking the numbers, stock and cash, the analysis supported that judgment.**
+
+**I was right to favor B under these assumptions. That does not guarantee B will outperform C in the real world.**
+
+**I'd pilot B and test the bundle against it with comparable visitors. I'd measure contribution profit per visitor, conversion, basket size, bundle substitution, inventory and cash. I'd give the CFO clear stop rules: the bundle earns rollout only if it delivers additional profit and the stock and cash safeguards hold.**
+
+**AI helped me examine the evidence and challenge my thinking. The decision was mine. I chose B because it balanced profitability, inventory readiness and financial stability. That's how I work: prove readiness, pilot, measure, then scale. Thank you.**
+
+---
+
+## Evidence and verification (not read aloud)
+
+The historical financial data was rebuilt from the learner records. The Q4 planning, downside and upside figures were recalculated using the verified Q3 basket mix, case assumptions, quoted costs and supplier constraints. These are conditional scenarios, not results of a real customer experiment. In particular, the bundle substitution threshold depends on the model's proportional-mix assumption. A full daily cash forecast remains unverified because receipt and dispatch dates are not provided.
+
+[Explore notes](AI_LAB_2_EXPLORE_NOTES.md) · [Working model](analysis/Button_Bear_Analysis_Model.xlsx)
