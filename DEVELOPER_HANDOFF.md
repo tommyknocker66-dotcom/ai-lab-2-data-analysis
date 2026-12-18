@@ -1,4 +1,4 @@
-# Developer Handoff — AI Lab 2 Data Analysis
+# Developer Handoff: AI Lab 2 Data Analysis
 
 Project: **AI Lab 2 Data Analysis** (Button & Bear Q4 offer decision)
 Owner: Thomas L. Ricks
@@ -102,14 +102,14 @@ Budget basis: approved June 15, before the blanket promotion. No discount, free 
 
 | Step | Effect | Running profit |
 |---|---:|---:|
-| Budget operating profit | — | $31,400 |
+| Budget operating profit |: | $31,400 |
 | Extra 1,000 orders at budget contribution ($35.00 − $14.12 − $5.00 − $6.00 = $9.88) | +$9,880 | $41,280 |
 | Smaller / different basket mix (actual gross $206,665 vs $210,000 at $35 × 6,000) | −$3,335 | $37,945 |
 | 10% discount | −$20,667 | $17,278 |
 | Product-cost mix saving (actual $84,462 vs $84,720 at $14.12 × 6,000) | +$258 | $17,537 |
 | Shipping cost per order $5.00 → $6.50 (6,000 × $1.50) | −$9,000 | $8,537 |
 | Marketing per order $6.00 → $6.50 (6,000 × $0.50) | −$3,000 | $5,537 |
-| Actual operating profit | — | $5,537 |
+| Actual operating profit |: | $5,537 |
 
 Shipping increase split: $5,000 volume (1,000 extra orders × $5) + $9,000 unit cost. Carrier surcharge rose July $0.50, August $1.00, September $1.50 per order.
 Marketing increase split: $6,000 volume + $3,000 unit cost.

@@ -1,4 +1,4 @@
-# AI Lab 2 Recording Script — Thomas L. Ricks
+# AI Lab 2 Recording Script: Thomas L. Ricks
 
 Read the bold lines out loud. Do not read the screen cues in brackets.
 Target: about 4 minutes at a calm pace. The lab asks for 3 to 5 minutes, in your own voice, with the finished dashboard visible on screen.

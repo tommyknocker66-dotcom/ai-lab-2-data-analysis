@@ -1,4 +1,4 @@
-# AI Lab 2 Data Analysis — Button & Bear
+# AI Lab 2 Data Analysis: Button & Bear
 
 Thomas L. Ricks · MasterClass Executive AI Lab 2 · Data & Financial Analysis
 
