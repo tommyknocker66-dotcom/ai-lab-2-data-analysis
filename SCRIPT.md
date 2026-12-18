@@ -3,6 +3,10 @@
 Read the bold lines out loud. Do not read the screen cues in brackets.
 Target: about 4 minutes at a calm pace. The lab asks for 3 to 5 minutes, in your own voice, with the finished dashboard visible on screen.
 
+> Step 1 verification (not read aloud): Historical order, revenue, cost and profit figures were independently reconciled from learner case files. The Q3 historical comparison is confirmed. Q4 scenario figures, stock purchases, bundle threshold, and the recommendation are retained from the earlier project but are NOT reconfirmed by Step 1. Do not record those sections as verified until you complete Frame, Analyze and Verify.
+>
+> [AI_LAB_2_EXPLORE_NOTES.md](AI_LAB_2_EXPLORE_NOTES.md)
+
 ## Before you press record
 
 1. Open the presentation site and leave it at the top, on “More orders. Almost no profit.”
@@ -18,7 +22,7 @@ Target: about 4 minutes at a calm pace. The lab asks for 3 to 5 minutes, in your
 
 **I'm Thomas Ricks. I lead go-lives, so I do not call something ready because the screen looks good. I call it ready when the numbers, the stock, the cash, and the fallback are ready.**
 
-**For this lab, I used that test on Button and Bear, a fictional teddy-bear company choosing its next quarter's offer before buying more stock. Option A keeps ten percent off and free delivery. Option B resets prices and charges delivery under forty-five dollars. Option C adds a forty-nine dollar bundle.**
+**For this lab, I used that test on Button and Bear, a fictional teddy-bear company choosing its next quarter's offer before buying more stock. Option A keeps ten percent off and free delivery. Option B resets prices, charges four dollars and ninety-five cents for delivery below forty-five dollars, and ships free at forty-five dollars or more. Option C adds a forty-nine dollar Pocket and Classic bundle with a gift sleeve.**
 
 **At first look, the bundle wins. My job was to find out if that win was real.**
 
@@ -28,7 +32,7 @@ Target: about 4 minutes at a calm pace. The lab asks for 3 to 5 minutes, in your
 
 **I used AI to rebuild the business from the raw records: ten thousand eight hundred orders and twelve thousand six hundred thirty product lines.**
 
-**We grouped product lines by order first, so shipping was never counted twice. Every monthly total matched. Then I asked AI to argue against me. That check changed this project.**
+**We grouped product lines by order first so shipping was never counted twice. The order-derived totals matched all six reported months. Marketing was checked against the attribution file, and overhead came from the monthly financial records.**
 
 ## 1:05–1:50 · What Q3 revealed
 
@@ -40,7 +44,7 @@ Target: about 4 minutes at a calm pace. The lab asks for 3 to 5 minutes, in your
 
 **The extra orders helped by about nine thousand nine hundred dollars. The ten percent discount took back about twenty thousand seven hundred. Higher shipping cost per order took another nine thousand. Smaller baskets and higher marketing cost finished the bridge.**
 
-**Baskets got small, paid orders rose, and organic orders stayed flat. That bridge explains the money. It does not prove the promotion caused every change, because marketing and carrier surcharges rose at the same time.**
+**Single-bear baskets rose from about sixty-five percent in April through June to eighty percent in Q3. Paid-attributed orders rose, while organic and direct orders stayed flat during Q3. That bridge explains the money. It does not prove the promotion caused every change, because marketing and carrier surcharges rose at the same time.**
 
 ## 1:50–2:45 · The Q4 model and the bundle question
 
@@ -86,7 +90,7 @@ Target: about 4 minutes at a calm pace. The lab asks for 3 to 5 minutes, in your
 
 ## If you run long
 
-Cut this sentence first: “Baskets got small, paid orders rose, and organic orders stayed flat.”
+Cut this sentence first: “Single-bear baskets rose from about sixty-five percent in April through June to eighty percent in Q3. Paid-attributed orders rose, while organic and direct orders stayed flat during Q3.”
 
 ## If you run short
 
