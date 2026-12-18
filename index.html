@@ -9,7 +9,7 @@
 :root{--navy:#10243e;--navy2:#17365e;--gold:#c9a227;--gold2:#e6c65c;--cream:#f7f1e3;--paper:#fffdf7;--ink:#1c2733;--muted:#5a6a7a;--line:#ddd3ba;--green:#177245;--red:#b3261e;--amber:#9a6a00;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.55}
 a{color:var(--navy2)} .sans,nav,.kicker,.btn,.stat b,.card h3,th,.tag{font-family:Arial,Helvetica,sans-serif}
-header{position:sticky;top:0;z-index:10;background:rgba(16,36,62,.97);color:#fff;border-bottom:3px solid var(--gold)}
+header{position:sticky;top:0;z-index:50;background:#10243e;color:#fff;border-bottom:3px solid var(--gold);box-shadow:0 4px 18px rgba(16,36,62,.25)}
 nav{max-width:1180px;margin:auto;display:flex;gap:18px;align-items:center;padding:12px 20px;flex-wrap:wrap;font-size:14px}
 nav .brand{font-weight:700;letter-spacing:.04em;margin-right:auto}nav a{color:#fff;text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
 .hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 62%,#244a73);color:#fff;padding:64px 20px 52px}
@@ -18,7 +18,7 @@ nav .brand{font-weight:700;letter-spacing:.04em;margin-right:auto}nav a{color:#f
 h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:14px 0}h2{font-size:clamp(28px,4vw,42px);line-height:1.12;color:var(--navy);margin:0 0 12px}h3{color:var(--navy)}
 .hero p{font-size:clamp(18px,2.4vw,23px);max-width:860px;color:#eef3f8}
 .rec{background:#fff;color:var(--ink);border-left:8px solid var(--gold);border-radius:var(--radius);padding:22px 24px;margin-top:28px;max-width:920px;box-shadow:0 16px 40px rgba(0,0,0,.22)}
-.rec strong{color:var(--navy);font-size:21px}
+.rec strong{color:var(--navy);font-size:21px}.rec p{color:#33465c;font-size:18px}
 .btn{display:inline-block;background:var(--gold);color:#171106!important;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:999px;margin:8px 8px 0 0}
 .btn.secondary{background:transparent;color:#fff!important;border:2px solid #fff}
 section{padding:54px 0;border-bottom:1px solid var(--line)}section.alt{background:var(--cream)}
@@ -33,7 +33,7 @@ table{width:100%;border-collapse:collapse;background:#fff;margin-top:20px;font-s
 th{background:var(--navy);color:#fff;text-align:left;padding:12px}td{padding:11px 12px;border-bottom:1px solid #e7dfca;vertical-align:top}
 tr.pick td{background:#eaf5ee;font-weight:700}.neg{color:var(--red);font-weight:700}.pos{color:var(--green);font-weight:700}
 .bar-row{display:grid;grid-template-columns:220px 1fr 110px;gap:12px;align-items:center;margin:10px 0;font-family:Arial,sans-serif;font-size:14px}
-.bar{height:22px;background:#e9e2cf;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:var(--navy2)}.bar i.gold{background:var(--gold)}.bar i.green{background:var(--green)}.bar i.red{background:var(--red)}
+.bar{height:22px;background:#e9e2cf;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:var(--navy2)}.bar.diverge{position:relative;background:linear-gradient(to right,#f3e3e0 0 50%,#e9e2cf 50% 100%)}.bar.diverge:before{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:#8a97a5}.bar.diverge i{position:absolute;top:0}.bar i.gold{background:var(--gold)}.bar i.green{background:var(--green)}.bar i.red{background:var(--red)}
 .callout{background:#fff;border:1px solid var(--line);border-left:8px solid var(--navy2);border-radius:var(--radius);padding:20px 22px;margin-top:22px}
 .callout.warn{border-left-color:var(--amber)}.callout.good{border-left-color:var(--green)}
 .toggle{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.toggle button{font-family:Arial,sans-serif;font-weight:700;border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:10px 16px;cursor:pointer}
@@ -221,7 +221,7 @@ const money=n=>(n<0?"−$":"$")+Math.abs(Math.round(n)).toLocaleString("en-US");
 function showScenario(name){
  const s=scenarios[name];document.getElementById("scenario-note").textContent=s.note;
  const max=Math.max(...s.rows.map(r=>Math.abs(r[3])));
- document.getElementById("scenario-chart").innerHTML=s.rows.map(r=>`<div class="bar-row"><span>${r[0]}</span><div class="bar"><i class="${r[3]<0?"red":r[0].startsWith("B")?"green":"gold"}" style="width:${Math.max(3,Math.abs(r[3])/max*100)}%"></i></div><b>${money(r[3])}</b></div>`).join("");
+ document.getElementById("scenario-chart").innerHTML=s.rows.map(r=>{const w=Math.max(2,Math.abs(r[3])/max*50);const left=r[3]<0?50-w:50;return `<div class="bar-row"><span>${r[0]}</span><div class="bar diverge"><i class="${r[3]<0?"red":r[0].startsWith("B")?"green":"gold"}" style="left:${left}%;width:${w}%"></i></div><b>${money(r[3])}</b></div>`}).join("");
  document.getElementById("scenario-table").innerHTML=s.rows.map(r=>`<tr class="${r[0].startsWith("B")?"pick":""}"><td>${r[0]}</td><td>${r[1].toLocaleString()}</td><td>$${r[2].toFixed(2)}</td><td>${money(r[3])}</td></tr>`).join("");
  document.querySelectorAll("[data-scenario]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.scenario===name?"true":"false"));
 }

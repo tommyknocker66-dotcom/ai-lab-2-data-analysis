@@ -86,7 +86,7 @@ Target: about 4 minutes at a calm pace. The lab asks for 3 to 5 minutes, in your
 
 ## If you run long
 
-Cut this sentence first: “Baskets also got small. One Pocket bear alone was about forty-four percent of Q3 orders. Paid orders rose, but organic orders stayed flat at seven hundred a month.”
+Cut this sentence first: “Baskets got small, paid orders rose, and organic orders stayed flat.”
 
 ## If you run short
 
